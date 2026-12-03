@@ -47,6 +47,18 @@ Plataforma web de agendamiento de quirófanos: login con roles (9 roles), flujo 
 
 ---
 
+## 🐍 Actividad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DilanDevs/DilanDevs/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DilanDevs/DilanDevs/output/github-contribution-grid-snake-light.svg" />
+  <img alt="serpiente animada sobre el gráfico de contribuciones" src="https://raw.githubusercontent.com/DilanDevs/DilanDevs/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+*La serpiente recorre mi gráfico de contribuciones — se regenera sola cada 6 horas.*
+
+---
+
 ## 🛠️ Stack
 
 ![PHP](https://img.shields.io/badge/PHP_8-777BB4?logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![WhatsApp](https://img.shields.io/badge/WhatsApp_Business_API-25D366?logo=whatsapp&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?logo=google&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white) ![SQL](https://img.shields.io/badge/Dise%C3%B1o_SQL-migraciones-336791) ![Testing](https://img.shields.io/badge/Testing-fixtures_sin_red-6DB33F)
